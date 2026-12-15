@@ -86,7 +86,7 @@ function updateBusinessPlan() {
   const card = document.querySelector('#business-plan');
   if (!card) return;
   const annual = document.querySelector('[data-billing="annual"]').getAttribute('aria-pressed') === 'true';
-  const base = 19900;
+  const base = 49900;
   const extra = (businessExtras.hours + businessExtras.guests) * 990;
   const money = cents => (cents / 100).toLocaleString('pt-BR', {style:'currency',currency:'BRL'});
   card.querySelector('.plan-price strong').textContent = ((base + extra) / 100).toLocaleString('pt-BR', {minimumFractionDigits:2,maximumFractionDigits:2});
